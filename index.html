@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProShop - متجر علي إكسبريس الاحترافي</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fas fa-crown"></i>
+                <span class="logo-text">Pro<span class="highlight">Shop</span></span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#products" class="nav-link"><i class="fas fa-shopping-bag"></i> المنتجات</a></li>
+                <li><a href="#categories" class="nav-link"><i class="fas fa-list"></i> الفئات</a></li>
+                <li><a href="#deals" class="nav-link"><i class="fas fa-bolt"></i> العروض</a></li>
+                <li><a href="#contact" class="nav-link"><i class="fas fa-headset"></i> الدعم</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="btn-search"><i class="fas fa-search"></i></button>
+                <button class="btn-cart">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="btn-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    أفضل المنتجات العالمية
+                    <span class="highlight">بروابط تسويقية حصرية</span>
+                </h1>
+                <p class="hero-subtitle">
+                    تسوق من علي إكسبريس بأفضل الأسعار مع خصومات تصل إلى 70% 
+                    ودعم فني متكامل
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">
+                        <i class="fas fa-shopping-cart"></i> ابدأ التسوق
+                    </a>
+                    <a href="#deals" class="btn btn-secondary">
+                        <i class="fas fa-fire"></i> العروض الحالية
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">منتج مميز</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.8</span>
+                        <span class="stat-label">تقييم العملاء</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">دعم فني</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card card1">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Product">
+                    <div class="card-badge">-30%</div>
+                </div>
+                <div class="floating-card card2">
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Product">
+                    <div class="card-badge">الأكثر مبيعاً</div>
+                </div>
+                <div class="floating-card card3">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Product">
+                    <div class="card-badge">جديد</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">تصفح حسب الفئة</h2>
+                <p class="section-subtitle">اختر من بين أفضل الفئات المتاحة</p>
+            </div>
+            <div class="categories-grid">
+                <!-- Categories will be loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">المنتجات المميزة</h2>
+                <div class="section-filters">
+                    <button class="filter-btn active" data-filter="all">الكل</button>
+                    <button class="filter-btn" data-filter="electronics">إلكترونيات</button>
+                    <button class="filter-btn" data-filter="fashion">أزياء</button>
+                    <button class="filter-btn" data-filter="home">منزلية</button>
+                    <button class="filter-btn" data-filter="sports">رياضية</button>
+                </div>
+            </div>
+            <div class="products-grid" id="products-container">
+                <!-- Products will be loaded by JS -->
+            </div>
+            <div class="load-more">
+                <button class="btn btn-load" id="loadMore">
+                    <i class="fas fa-sync-alt"></i> تحميل المزيد
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section id="deals" class="deals">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">عروض اليوم</h2>
+                <div class="timer">
+                    <div class="time-box">
+                        <span id="hours">24</span>
+                        <span>ساعة</span>
+                    </div>
+                    <div class="time-box">
+                        <span id="minutes">60</span>
+                        <span>دقيقة</span>
+                    </div>
+                    <div class="time-box">
+                        <span id="seconds">60</span>
+                        <span>ثانية</span>
+                    </div>
+                </div>
+            </div>
+            <div class="deals-grid">
+                <!-- Deals will be loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <span>Pro<span class="highlight">Shop</span></span>
+                    </div>
+                    <p class="footer-about">
+                        نوفر أفضل المنتجات من علي إكسبريس مع روابط تسويقية حصرية 
+                        وضمان أفضل سعر وجودة.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#products">المنتجات</a></li>
+                        <li><a href="#categories">الفئات</a></li>
+                        <li><a href="#deals">العروض</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>الدعم</h3>
+                    <ul>
+                        <li><a href="#">كيفية الشراء</a></li>
+                        <li><a href="#">الشحن والتوصيل</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>اشترك في النشرة</h3>
+                    <p>احصل على آخر العروض والمستجدات</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="بريدك الإلكتروني" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 ProShop. جميع الحقوق محفوظة. هذا الموقع يستخدم روابط تسويقية تابعة.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
